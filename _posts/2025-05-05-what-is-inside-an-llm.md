@@ -1,6 +1,6 @@
 ---
 description: "A downloaded LLM file holds weights (billions of learned numbers, about 99.9% of the bytes) and metadata (a small header that says how to read them). The program that computes with them is separate. Qwen3-30B-A3B 8-bit is the example."
-title: "What Is Inside an LLM File?"
+title: "Inside an LLM File"
 tags:
 - ai
 - llm
